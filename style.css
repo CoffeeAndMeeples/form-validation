@@ -1,0 +1,34 @@
+body {
+    background-color: beige;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+form > div {
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    
+}
+input {
+    flex: 1;
+    max-width: 160px;
+}
+
+.validation-form input:invalid {
+    border-color: red;
+}
+
+.error.active {
+    display:block;
+    font-size: smaller;
+    color: red;
+}
+
+.error {
+    display: none;
+}

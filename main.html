@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <title>Document</title>
+    <form action="submit" id="validation-form" novalidate>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email">
+            <div class="alert-text" display="none"></div>
+        </div>
+        <div>
+            <label for="country">Country</label>
+            <input type="text" name="country" id="country" required>
+            <div class="alert-text" display="none"></div>
+        </div>
+        <div>
+            <label for="postalcode">Postal Code</label>
+            <input type="text" name="postalcode" id="postalcode" required>
+            <div class="alert-text" display="none"></div>
+        </div>
+        <div>
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required>
+            <div class="alert-text" display="none"></div>
+        </div>
+        <div>
+            <label for="confirm">Confirm Password</label>
+            <input type="password" name="confirm" id="confirm" required>
+            <div class="alert-text" display="none"></div>
+        </div>
+        <div>
+            <input type="submit" id="formsubmit">
+        </div>
+    </form>
+</head>
+<body>
+    
+</body>
+</html>
